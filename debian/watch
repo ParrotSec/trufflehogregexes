@@ -1,0 +1,9 @@
+version=4
+
+opts="mode=git,pretty=0.0.7~git%cd.%h" \
+  https://github.com/dxa4481/trufflehogregexes HEAD
+
+# Upstream doesn't tag releases, but if/when they do, we can use the below.
+#opts="filenamemangle=s%(?:.*?)?v?(\d[\d.]*)\.tar\.gz%trufflehogregexes-$1.tar.gz%" \
+#   https://github.com/dxa4481/truffleHogRegexes/tags \
+#   (?:.*?/)?v?(\d[\d.]*)\.tar\.gz debian uupdate
